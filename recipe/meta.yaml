@@ -12,7 +12,7 @@ source:
   sha256: 27e29714741b80ebe8c8dc412ca3751143583c7f4960300367db44bf697fc7ac
 
 build:
-  number: 0
+  number: 1
   skip: true  # [osx]
   rpaths:
     - lib/R/lib/
